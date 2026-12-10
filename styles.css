@@ -1,90 +1,449 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 0;
+/* Portfólio de Luis Placco
+   Cores tiradas da foto: o verde da árvore e a areia da parede. */
+
+:root {
+  --garrafa: #103a2b;   /* fundo principal */
+  --musgo: #0a2b20;     /* faixa mais escura (contato e rodapé) */
+  --folha: #2f8a5f;     /* linhas e detalhes sobre o verde */
+  --menta: #a6dcb9;     /* links e foco sobre o verde */
+  --areia: #ece4cf;     /* texto sobre o verde e fundo da faixa clara */
+  --areia-2: #dfd5bb;   /* realce da linha de projeto sob o cursor */
+  --tinta: #0f3326;     /* texto sobre a areia */
+
+  --titulo: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --texto: "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
+
+  --margem: clamp(1.25rem, 5vw, 4.5rem);
+}
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  background-color: #f5f5f5;
-  color: #333;
-  display: flex;
-  flex-direction: column;
-  min-height: 95vh;
 }
 
-header {
-  text-align: center;
-  padding: 20px;
-  background-color: #333;
-  color: rgb(255, 255, 255);
-  box-shadow: 0 4px 8px rgba(197, 22, 174, 0.13);
+html {
+  scroll-behavior: smooth;
 }
 
-main {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 20px;
-  flex: 1;
-}
-
-.intro {
-  display: flex;
-  align-items: center;
-  background-color: white;
-  padding: 20px;
-  margin: 20px 0;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(197, 22, 174, 0.13);
-  max-width: 800px;
-  width: 100%;
-}
-
-.profile-photo {
-  border-radius: 50%;
-  margin-right: 20px;
-  width: 200px;
-  height: 200px;
-  object-fit: cover;
-}
-
-.intro-text {
-  max-width: 600px;
-}
-
-.about {
-  background-color: white;
-  padding: 20px;
-  margin: 20px 0;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(197, 22, 174, 0.13);
-  max-width: 800px;
-  width: 100%;
-  text-align: left;
-}
-
-footer {
-  text-align: center;
-  padding: 20px;
-  background-color: #333;
-  color: white;
-}
-
-.social-links {
-  list-style: none;
-  padding: 0;
+body {
   margin: 0;
-  display: flex;
-  justify-content: center;
+  background: var(--garrafa);
+  color: var(--areia);
+  font-family: var(--texto);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
-.social-links li {
-  margin: 0 10px;
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
-.social-links a {
-  color: white;
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--menta);
+  outline-offset: 3px;
+}
+
+.miolo {
+  max-width: calc(80rem + 2 * var(--margem));
+  margin: 0 auto;
+  padding: 0 var(--margem);
+}
+
+h2 {
+  margin: 0 0 clamp(1.5rem, 4vw, 3rem);
+  font-family: var(--titulo);
+  font-weight: 900;
+  font-size: clamp(3.25rem, 9vw, 7rem);
+  line-height: 0.9;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+
+/* ---------- link de pular e barra do topo ---------- */
+
+.pular {
+  position: absolute;
+  left: var(--margem);
+  top: -4rem;
+  padding: 0.6rem 1rem;
+  background: var(--areia);
+  color: var(--tinta);
+  font-weight: 700;
   text-decoration: none;
 }
 
-.social-links a:hover {
+.pular:focus {
+  top: 0.75rem;
+  z-index: 10;
+}
+
+.topo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem var(--margem);
+}
+
+.topo a {
+  text-decoration: none;
+}
+
+.topo-nome {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.topo nav {
+  display: flex;
+  gap: clamp(1rem, 3vw, 2.25rem);
+}
+
+.topo nav a {
+  padding-bottom: 0.15rem;
+  border-bottom: 2px solid transparent;
+}
+
+.topo nav a:hover {
+  border-bottom-color: var(--menta);
+}
+
+/* ---------- cartaz (abertura) ---------- */
+
+.cartaz {
+  padding: clamp(1rem, 3vw, 2.5rem) var(--margem) clamp(2.5rem, 6vw, 5rem);
+}
+
+.cartaz-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: end;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.cartaz-foto {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.saudacao {
+  margin: 0 0 0.25rem;
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  color: var(--menta);
+}
+
+.nome {
+  margin: 0;
+  font-family: var(--titulo);
+  font-weight: 900;
+  font-size: clamp(5.5rem, 17.5vw, 16rem);
+  line-height: 0.8;
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+}
+
+.nome .linha {
+  display: block;
+  overflow: hidden;
+  /* folga para o topo das letras não ser cortado pelo overflow */
+  padding-top: 0.06em;
+}
+
+.nome .linha > span {
+  display: block;
+}
+
+.resumo {
+  max-width: 32rem;
+  margin: clamp(1.25rem, 3vw, 2.25rem) 0 0;
+  font-size: clamp(1.125rem, 1.7vw, 1.375rem);
+  line-height: 1.45;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: clamp(1.5rem, 3vw, 2.25rem) 0 0;
+}
+
+.botao {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  border: 2px solid var(--areia);
+  color: var(--areia);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.botao:hover {
+  border-color: var(--menta);
+  color: var(--menta);
+}
+
+.botao-cheio {
+  background: var(--areia);
+  color: var(--tinta);
+}
+
+.botao-cheio:hover {
+  background: var(--menta);
+  border-color: var(--menta);
+  color: var(--tinta);
+}
+
+/* bloco de créditos, como no pé de um cartaz de filme */
+.creditos {
+  max-width: 62rem;
+  margin: clamp(2.5rem, 7vw, 5.5rem) auto 0;
+  padding-top: clamp(1.25rem, 3vw, 2rem);
+  border-top: 1px solid var(--folha);
+  font-family: var(--titulo);
+  font-weight: 500;
+  font-size: clamp(1.125rem, 2.3vw, 1.75rem);
+  line-height: 1.25;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--areia);
+}
+
+.creditos small {
+  font-weight: 300;
+  font-size: 0.62em;
+  letter-spacing: 0.1em;
+  color: var(--menta);
+}
+
+/* ---------- projetos (faixa clara) ---------- */
+
+.projetos {
+  padding: clamp(3.5rem, 9vw, 7rem) 0;
+  background: var(--areia);
+  color: var(--tinta);
+}
+
+.projetos :focus-visible {
+  outline-color: var(--tinta);
+}
+
+.lista-projetos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--tinta);
+}
+
+.lista-projetos li {
+  border-bottom: 1px solid var(--tinta);
+}
+
+.projeto {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr) minmax(0, 15rem);
+  gap: 0.5rem clamp(1rem, 3vw, 2.5rem);
+  align-items: baseline;
+  padding: clamp(1.1rem, 2.4vw, 1.75rem) 0.75rem;
+  margin: 0 -0.75rem;
+  text-decoration: none;
+}
+
+.projeto:hover {
+  background: var(--areia-2);
+}
+
+.projeto-ano {
+  font-family: var(--titulo);
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.projeto-titulo {
+  display: block;
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: clamp(2rem, 4.4vw, 3.25rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.projeto:hover .projeto-titulo {
   text-decoration: underline;
+  text-decoration-thickness: 0.07em;
+  text-underline-offset: 0.12em;
+}
+
+.projeto-descricao {
+  display: block;
+  max-width: 38rem;
+  margin-top: 0.5rem;
+}
+
+.projeto-stack {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-align: right;
+}
+
+.projetos-mais {
+  margin: 1.75rem 0 0;
+}
+
+.projetos-mais a {
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+/* ---------- sobre ---------- */
+
+.sobre {
+  padding: clamp(3.5rem, 9vw, 7rem) 0;
+}
+
+.sobre-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: start;
+}
+
+.sobre-texto p {
+  max-width: 36rem;
+  margin: 0 0 1.1rem;
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+}
+
+.sobre-stack {
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--folha);
+}
+
+.sobre-stack h3 {
+  margin: 1.5rem 0 0.2rem;
+  font-family: var(--texto);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: var(--menta);
+}
+
+.sobre-stack p {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ---------- contato e rodapé ---------- */
+
+.contato {
+  padding: clamp(3.5rem, 9vw, 7rem) 0;
+  background: var(--musgo);
+}
+
+.contato-chamada {
+  max-width: 34rem;
+  margin: 0;
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+  line-height: 1.35;
+}
+
+.rodape {
+  padding: 1.5rem var(--margem) 2rem;
+  background: var(--musgo);
+  border-top: 1px solid var(--folha);
+  font-size: 0.9375rem;
+  color: var(--menta);
+}
+
+.rodape p {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+/* ---------- entrada da página: uma sequência só ---------- */
+
+@keyframes subir {
+  from { transform: translateY(105%); }
+  to   { transform: translateY(0); }
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nome .linha > span {
+    animation: subir 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  .nome .linha:nth-child(2) > span {
+    animation-delay: 0.1s;
+  }
+
+  .saudacao,
+  .resumo,
+  .cartaz .acoes,
+  .creditos {
+    animation: aparecer 0.7s ease-out 0.55s both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------- telas menores ---------- */
+
+@media (max-width: 52rem) {
+  .cartaz-grade {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .cartaz-foto {
+    aspect-ratio: 1 / 1;
+    object-position: 50% 25%;
+  }
+
+  .nome {
+    font-size: clamp(5rem, 27vw, 11rem);
+  }
+
+  .sobre-grade {
+    grid-template-columns: 1fr;
+  }
+
+  .projeto {
+    grid-template-columns: 3.75rem minmax(0, 1fr);
+  }
+
+  .projeto-stack {
+    grid-column: 2;
+    text-align: left;
+  }
+}
+
+@media (max-width: 26rem) {
+  .topo-nome {
+    display: none;
+  }
+
+  .topo {
+    justify-content: flex-start;
+  }
 }
