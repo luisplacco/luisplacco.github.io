@@ -5,165 +5,126 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luis Placco | Portfólio</title>
     <meta name="description" content="Portfólio de Luis Placco, dev de Bauru/SP: automação de processos com Python e apps com React Native e Node.js.">
-    <meta name="theme-color" content="#103a2b">
+    <meta name="theme-color" content="#0f1613">
     <meta property="og:title" content="Luis Placco | Portfólio">
     <meta property="og:description" content="Automação de processos com Python e apps com React Native e Node.js.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://luisplacco.github.io/">
     <meta property="og:image" content="https://luisplacco.github.io/portifolio-lipe.png">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23103a2b'/%3E%3Cpath d='M14 14h9v27h12v9H14zM38 14h9v36h-9z' fill='%23ece4cf'/%3E%3C/svg%3E">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300;500;800;900&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1613'/%3E%3Cpath d='M16 16h8v24h11v8H16zM39 16h8v32h-8z' fill='%234ade80'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <a class="pular" href="#projetos">Pular para os projetos</a>
-
     <header class="topo">
-        <a class="topo-nome" href="#inicio">luisplacco</a>
-        <nav aria-label="Seções da página">
-            <a href="#projetos">Projetos</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#contato">Contato</a>
-        </nav>
+        <div class="miolo topo-linha">
+            <a class="marca" href="#inicio">Luis Placco</a>
+            <nav aria-label="Seções da página">
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section class="cartaz" id="inicio">
-            <div class="cartaz-grade">
-                <img class="cartaz-foto" src="portifolio-lipe.png" alt="Foto de Luis Placco" width="720" height="752">
-
-                <div class="cartaz-texto">
-                    <p class="saudacao">Olá, eu sou o</p>
-                    <h1 class="nome">
-                        <span class="linha"><span>Luis</span></span>
-                        <span class="linha"><span>Placco</span></span>
-                    </h1>
-                    <p class="resumo">Dev de Bauru/SP. Automatizo processos com Python e construo apps com React Native e Node.js.</p>
-                    <p class="acoes">
-                        <a class="botao botao-cheio" href="#projetos">Ver projetos</a>
-                        <a class="botao" href="https://github.com/luisplacco" target="_blank" rel="noopener">GitHub</a>
-                    </p>
-                </div>
-            </div>
-
-            <p class="creditos">
-                <small>um portfólio de</small> Luis Placco
-                <small>escrito em</small> Python JavaScript TypeScript Kotlin Java
-                <small>com</small> React&nbsp;Native Next.js Node.js Express Prisma Tailwind SQLite Selenium
-                <small>rodado em</small> Bauru&nbsp;SP
-                <small>no GitHub desde</small> 2022
-            </p>
-        </section>
-
-        <section class="projetos" id="projetos">
-            <div class="miolo">
-                <h2>Projetos</h2>
-
-                <ol class="lista-projetos">
-                    <li>
-                        <a class="projeto" href="https://github.com/luisplacco/setupdpc" target="_blank" rel="noopener">
-                            <span class="projeto-ano">2026</span>
-                            <span class="projeto-corpo">
-                                <span class="projeto-titulo">Android<wbr>Provisioning<wbr>Lab</span>
-                                <span class="projeto-descricao">Laboratório para estudar o provisionamento corporativo de Android por NFC: gera, grava e relê a tag que configura um aparelho recém-formatado.</span>
-                            </span>
-                            <span class="projeto-stack">Kotlin, Python, PowerShell</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="projeto" href="https://github.com/luisplacco/relatorio-movimentacao" target="_blank" rel="noopener">
-                            <span class="projeto-ano">2026</span>
-                            <span class="projeto-corpo">
-                                <span class="projeto-titulo">Relatório de Movimentação</span>
-                                <span class="projeto-descricao">App desktop que lê o relatório de movimentação de aparelhos, cruza os IMEIs com o estoque e agrupa tudo por origem e destino.</span>
-                            </span>
-                            <span class="projeto-stack">Python, CustomTkinter</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="projeto" href="https://github.com/luisplacco/snacktec" target="_blank" rel="noopener">
-                            <span class="projeto-ano">2025</span>
-                            <span class="projeto-corpo">
-                                <span class="projeto-titulo">SnackTec</span>
-                                <span class="projeto-descricao">Meu TCC: app de pedidos para cantinas escolares, com cardápio, carrinho, acompanhamento do pedido e área do administrador.</span>
-                            </span>
-                            <span class="projeto-stack">React Native, Expo</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="projeto" href="https://github.com/luisplacco/snacktec-api" target="_blank" rel="noopener">
-                            <span class="projeto-ano">2025</span>
-                            <span class="projeto-corpo">
-                                <span class="projeto-titulo">SnackTec API</span>
-                                <span class="projeto-descricao">A API que atende o app do SnackTec: login com JWT, senhas com bcrypt, produtos e pedidos em SQLite.</span>
-                            </span>
-                            <span class="projeto-stack">Node.js, Express, SQLite</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="projeto" href="https://github.com/luisplacco/projeto-fullstackweek" target="_blank" rel="noopener">
-                            <span class="projeto-ano">2025</span>
-                            <span class="projeto-corpo">
-                                <span class="projeto-titulo">Cardápio digital</span>
-                                <span class="projeto-descricao">Cardápio de restaurante com categorias e produtos, feito durante a Full Stack Week.</span>
-                            </span>
-                            <span class="projeto-stack">Next.js, TypeScript, Prisma, Tailwind</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="projeto" href="https://github.com/luisplacco/cat-s_way_home" target="_blank" rel="noopener">
-                            <span class="projeto-ano">2024</span>
-                            <span class="projeto-corpo">
-                                <span class="projeto-titulo">Cat's Way Home</span>
-                                <span class="projeto-descricao">Joguinho de perguntas em inglês: cada resposta certa leva o gatinho um passo mais perto de casa.</span>
-                            </span>
-                            <span class="projeto-stack">JavaScript, HTML, CSS</span>
-                        </a>
-                    </li>
-                </ol>
-
-                <p class="projetos-mais">Cada projeto abre no GitHub. O resto está em <a href="https://github.com/luisplacco?tab=repositories" target="_blank" rel="noopener">todos os repositórios</a>.</p>
-            </div>
-        </section>
-
-        <section class="sobre" id="sobre">
-            <div class="miolo sobre-grade">
-                <div class="sobre-texto">
-                    <h2>Sobre</h2>
-                    <p>Comecei no curso de Desenvolvimento de Sistemas e não parei mais. Hoje meu dia a dia é automação de processos: robôs em Python com Selenium, planilhas com pandas e painéis para acompanhar tudo.</p>
-                    <p>Assim como o Eren Yeager na busca para entender os Titãs, sigo explorando linguagens e técnicas novas. Gosto de fuçar em coisa diferente, do provisionamento de Android por NFC a joguinho em JavaScript.</p>
-                    <p>Agora estou estudando TypeScript, Next.js e Kotlin.</p>
-                </div>
-
-                <div class="sobre-stack">
-                    <h3>Linguagens</h3>
-                    <p>Python, JavaScript, TypeScript, Kotlin, Java</p>
-                    <h3>Web e mobile</h3>
-                    <p>React Native, Next.js, Node.js, Express, Prisma, Tailwind</p>
-                    <h3>Automação e dados</h3>
-                    <p>Selenium, pandas, SQLite</p>
-                    <h3>Ferramentas</h3>
-                    <p>Git, GitHub, VS Code</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="contato" id="contato">
-            <div class="miolo">
-                <h2>Contato</h2>
-                <p class="contato-chamada">Quer trocar uma ideia sobre um projeto ou uma vaga? Me chama.</p>
-                <p class="acoes">
-                    <a class="botao botao-cheio" href="mailto:lfelipe0507@gmail.com">Mandar e-mail</a>
-                    <a class="botao" href="https://github.com/luisplacco" target="_blank" rel="noopener">GitHub</a>
+        <section class="inicio miolo" id="inicio">
+            <div class="inicio-texto">
+                <p class="ola">Olá, meu nome é</p>
+                <h1>Luis Placco</h1>
+                <p class="frase">Automatizo processos e faço apps.</p>
+                <p class="resumo">Sou dev de Bauru/SP. Trabalho com automação em Python e gosto de construir apps com React Native e Node.js.</p>
+                <p class="botoes">
+                    <a class="botao" href="#projetos">Ver projetos</a>
+                    <a class="botao botao-simples" href="https://github.com/luisplacco" target="_blank" rel="noopener">GitHub</a>
                 </p>
             </div>
+            <img class="foto" src="portifolio-lipe.png" alt="Foto de Luis Placco" width="720" height="752">
+        </section>
+
+        <section class="miolo" id="sobre">
+            <h2>Sobre mim</h2>
+            <div class="sobre">
+                <div>
+                    <p>Comecei no curso de Desenvolvimento de Sistemas e não parei mais. Hoje meu dia a dia é automação de processos: robôs em Python com Selenium, planilhas com pandas e painéis para acompanhar tudo.</p>
+                    <p>Assim como o Eren Yeager na busca para entender os Titãs, sigo explorando linguagens e técnicas novas. Agora estou estudando TypeScript, Next.js e Kotlin.</p>
+                </div>
+                <div>
+                    <p class="lista-titulo">Tecnologias que uso:</p>
+                    <ul class="tecnologias">
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>TypeScript</li>
+                        <li>React Native</li>
+                        <li>Node.js</li>
+                        <li>Next.js</li>
+                        <li>Kotlin</li>
+                        <li>Java</li>
+                        <li>SQLite</li>
+                        <li>Selenium</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="miolo" id="projetos">
+            <h2>Projetos</h2>
+            <ul class="projetos">
+                <li>
+                    <a class="cartao" href="https://github.com/luisplacco/snacktec" target="_blank" rel="noopener">
+                        <h3>SnackTec</h3>
+                        <p>Meu TCC: app de pedidos para cantinas escolares, com cardápio, carrinho e área do administrador.</p>
+                        <p class="stack">React Native, Expo</p>
+                    </a>
+                </li>
+                <li>
+                    <a class="cartao" href="https://github.com/luisplacco/snacktec-api" target="_blank" rel="noopener">
+                        <h3>SnackTec API</h3>
+                        <p>A API que atende o app do SnackTec: login com JWT, produtos e pedidos.</p>
+                        <p class="stack">Node.js, Express, SQLite</p>
+                    </a>
+                </li>
+                <li>
+                    <a class="cartao" href="https://github.com/luisplacco/setupdpc" target="_blank" rel="noopener">
+                        <h3>AndroidProvisioningLab</h3>
+                        <p>Estudo de provisionamento corporativo de Android por NFC: gera, grava e relê a tag que configura o aparelho.</p>
+                        <p class="stack">Kotlin, Python</p>
+                    </a>
+                </li>
+                <li>
+                    <a class="cartao" href="https://github.com/luisplacco/relatorio-movimentacao" target="_blank" rel="noopener">
+                        <h3>Relatório de Movimentação</h3>
+                        <p>App desktop que cruza a movimentação de aparelhos com o estoque pelo IMEI.</p>
+                        <p class="stack">Python, CustomTkinter</p>
+                    </a>
+                </li>
+                <li>
+                    <a class="cartao" href="https://github.com/luisplacco/projeto-fullstackweek" target="_blank" rel="noopener">
+                        <h3>Cardápio digital</h3>
+                        <p>Cardápio de restaurante com categorias e produtos, feito na Full Stack Week.</p>
+                        <p class="stack">Next.js, Prisma, Tailwind</p>
+                    </a>
+                </li>
+                <li>
+                    <a class="cartao" href="https://github.com/luisplacco/cat-s_way_home" target="_blank" rel="noopener">
+                        <h3>Cat's Way Home</h3>
+                        <p>Joguinho de perguntas em inglês: cada resposta certa leva o gatinho para mais perto de casa.</p>
+                        <p class="stack">JavaScript, HTML, CSS</p>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="miolo contato" id="contato">
+            <h2>Contato</h2>
+            <p>Quer trocar uma ideia sobre um projeto ou uma vaga? Me chama.</p>
+            <p class="botoes">
+                <a class="botao" href="mailto:lfelipe0507@gmail.com">Mandar e-mail</a>
+            </p>
         </section>
     </main>
 
     <footer class="rodape">
-        <p>Luis Placco, Bauru/SP, 2026</p>
+        <p>Luis Placco, Bauru/SP</p>
     </footer>
 </body>
 </html>
